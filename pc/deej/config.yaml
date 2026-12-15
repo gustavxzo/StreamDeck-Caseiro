@@ -1,0 +1,15 @@
+# Configuração do Deej para o Stream Deco
+# Coloque este arquivo na mesma pasta do deej.exe.
+
+slider_mapping:
+  0: discord.exe     # knob 1 (GP26)
+  1: deej.current    # knob 2 (GP27): o app que está em foco (o jogo)
+  2: mic             # knob 3 (GP28): microfone
+
+# A porta de dados do Pico. Aparecem duas (ex.: COM6 e COM7):
+# use a que NÃO é o console do Thonny.
+com_port: COM7
+baud_rate: 9600
+
+invert_sliders: false
+noise_reduction: default
